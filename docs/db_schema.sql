@@ -1,0 +1,1 @@
+-- Схема БД SQLite (таблицы operations, categories, limits)
